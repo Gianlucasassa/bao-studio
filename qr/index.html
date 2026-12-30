@@ -28,14 +28,14 @@ Eravamo</div>
 <section>
 <h1 id="title">Qui si pubblica solo quando si è insieme.</h1>
 <p>Eravamo è un social piccolo: si pubblica solo da una stanza aperta sul momento, con chi è lì vicino. Chi entra accetta prima di comparire nell’hangout.</p>
-<div class="card"><h2>Hai già l’app?</h2><p id="have">Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app e inquadralo di nuovo da lì.</p></div>
-<div class="card"><h2>Non ce l’hai?</h2><p>Per ora è in prova tra amici e non si scarica ancora dagli store. Chiedi un invito a chi ti ha mostrato il codice.</p></div>
+<div class="card"><h2>Hai già l’app?</h2><p id="have">Se ti hanno scritto il loro username, cercalo in Persone; se non lo trovi, usate il QR quando siete insieme. Se hai inquadrato un codice, inquadralo di nuovo da dentro l’app.</p></div>
+<div class="card"><h2>Non ce l’hai?</h2><p>Per ora è in prova tra amici e non si scarica ancora dagli store. Chiedi un invito a chi ti ha portato qui.</p></div>
 <p class="small">Questa pagina non usa cookie e non manda a nessuno il codice che hai inquadrato. La ospita GitHub che, come ogni sito, vede l’indirizzo IP di chi la apre.</p>
 </section>
 <hr>
 <section lang="en">
 <h2>In English</h2>
-<p>Eravamo is a small social app where you post from a room opened on the spot, with the people next to you. This code is read from inside the app. For now it is a private test among friends: ask whoever showed you the code for an invite.</p>
+<p>Eravamo is a small social app where you post from a room opened on the spot, with the people next to you. If you scanned a code, scan it again from inside the app. For now it is a private test among friends: ask whoever sent you here for an invite.</p>
 </section>
 </main>
 <script>
@@ -47,7 +47,7 @@ if (kind === 's=') {
   document.getElementById('have').textContent = 'Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app, tocca «Entra con un QR» e inquadralo di nuovo.';
 } else if (kind === 'a=') {
   document.getElementById('title').textContent = 'Qualcuno vuole aggiungerti agli amici.';
-  document.getElementById('have').textContent = 'Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app, vai su Amici, tocca «Il tuo QR» e poi «Inquadra un QR».';
+  document.getElementById('have').textContent = 'Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app, vai su Persone, tocca «Il tuo QR» e poi «Inquadra un QR».';
 }
 </script>
 </body></html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eravamo</title>
+<meta name="description" content="Il social dove si pubblica solo quando si è insieme.">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#FFF8F1;--card:#FFFFFF;--fg:#1A1215;--muted:#6A5F63;--line:#E8DDD3;--spritz:#FF5B2E}
+@media (prefers-color-scheme:dark){:root{--bg:#141114;--card:#1F1A1E;--fg:#F7F0E8;--muted:#A99E98;--line:#3A3238}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:max(32px,env(safe-area-inset-top)) 20px 48px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+.brand svg{width:44px;height:44px;border-radius:11px}
+h1{font-size:34px;line-height:1.1;letter-spacing:-.5px;margin:32px 0 12px;text-wrap:balance}
+p{margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin:24px 0}
+h2{font-size:18px;margin:0 0 6px}
+.card p:last-child{margin:0}
+.small{color:var(--muted);font-size:15px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+[hidden]{display:none}
+</style></head>
+<body><main>
+<div class="brand">
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#FF5B2E"/><circle cx="25" cy="32" r="14" fill="#1A1215"/><circle cx="39" cy="32" r="14" fill="#1A1215"/><path d="M32 19.9a14 14 0 0 1 0 24.2 14 14 0 0 1 0-24.2z" fill="#FFF8F1"/></svg>
+Eravamo</div>
+
+<section>
+<h1 id="title">Qui si pubblica solo quando si è insieme.</h1>
+<p>Eravamo è un social piccolo: si pubblica solo da una stanza aperta sul momento, con chi è lì vicino. Chi entra accetta prima di comparire nell’hangout.</p>
+<div class="card"><h2>Hai già l’app?</h2><p id="have">Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app e inquadralo di nuovo da lì.</p></div>
+<div class="card"><h2>Non ce l’hai?</h2><p>Per ora è in prova tra amici e non si scarica ancora dagli store. Chiedi un invito a chi ti ha mostrato il codice.</p></div>
+<p class="small">Questa pagina non usa cookie e non manda a nessuno il codice che hai inquadrato. La ospita GitHub che, come ogni sito, vede l’indirizzo IP di chi la apre.</p>
+</section>
+<hr>
+<section lang="en">
+<h2>In English</h2>
+<p>Eravamo is a small social app where you post from a room opened on the spot, with the people next to you. This code is read from inside the app. For now it is a private test among friends: ask whoever showed you the code for an invite.</p>
+</section>
+</main>
+<script>
+// The code stays out of the address bar, so sharing this page does not share it.
+var kind = location.hash.slice(1, 3);
+if (location.hash) history.replaceState(null, '', location.pathname);
+if (kind === 's=') {
+  document.getElementById('title').textContent = 'Ti stanno facendo entrare in un hangout.';
+  document.getElementById('have').textContent = 'Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app, tocca «Entra con un QR» e inquadralo di nuovo.';
+} else if (kind === 'a=') {
+  document.getElementById('title').textContent = 'Qualcuno vuole aggiungerti agli amici.';
+  document.getElementById('have').textContent = 'Questo codice si legge da dentro Eravamo, non dalla fotocamera del telefono. Apri l’app, vai su Amici, tocca «Il tuo QR» e poi «Inquadra un QR».';
+}
+</script>
+</body></html>
